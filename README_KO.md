@@ -53,34 +53,78 @@ AI:   왜 그만둬요? 그냥 일 안 하면 되죠.
 
 ## 🚀 빠른 시작
 
-### 설치
+> ⚠️ **중요**: `/ruozhi-ask` 등의 명령어는 **AI 채팅창의 슬래시 명령어**입니다 — 터미널/CMD 명령어가 아닙니다.
+> CMD, PowerShell, Terminal에서 실행하지 마세요. 설치 후 AI 채팅창에서 입력하세요.
+
+### 1단계: Skill 설치 (로컬에 클론)
 
 #### Claude Code 사용자:
+
+**macOS / Linux:**
 ```bash
 cd your-project
 mkdir -p .claude/skills
 git clone https://github.com/hdzattain/ruozhi-skills .claude/skills/create-ruozhi
 ```
 
+**Windows CMD:**
+```cmd
+cd your-project
+mkdir .claude\skills
+git clone https://github.com/hdzattain/ruozhi-skills .claude\skills\create-ruozhi
+```
+
+---
+
 #### OpenClaw 사용자:
+
+**macOS / Linux:**
 ```bash
 git clone https://github.com/hdzattain/ruozhi-skills ~/.openclaw/skills/create-ruozhi
 ```
 
+**Windows CMD:**
+```cmd
+git clone https://github.com/hdzattain/ruozhi-skills %USERPROFILE%\.openclaw\skills\create-ruozhi
+```
+
+**Windows PowerShell:**
+```powershell
+git clone https://github.com/hdzattain/ruozhi-skills "$env:USERPROFILE\.openclaw\skills\create-ruozhi"
+```
+
+---
+
 #### WorkBuddy 사용자:
+
+**macOS / Linux:**
 ```bash
 git clone https://github.com/hdzattain/ruozhi-skills ~/.workbuddy/skills/create-ruozhi
 ```
 
-### 사용법
+**Windows CMD:**
+```cmd
+git clone https://github.com/hdzattain/ruozhi-skills %USERPROFILE%\.workbuddy\skills\create-ruozhi
+```
 
-설치 후 채팅에서 입력:
+**Windows PowerShell:**
+```powershell
+git clone https://github.com/hdzattain/ruozhi-skills "$env:USERPROFILE\.workbuddy\skills\create-ruozhi"
+```
+
+---
+
+### 2단계: AI 채팅창에서 사용
+
+설치 후, **Claude Code / OpenClaw / WorkBuddy 채팅창**을 열고 입력:
 
 ```
-/ruozhi-ask    # 무엇이든 물어보고 바보 지혜 받기
-/ruozhi-create # 일반 텍스트를 바보 스타일로 변환
-/ruozhi-game   # AI와 연상 게임 즐기기
+/ruozhi-ask    → 무엇이든 물어보고 바보 지혜 받기
+/ruozhi-create → 일반 텍스트를 바보 스타일로 변환
+/ruozhi-game   → AI와 연상 게임 즐기기
 ```
+
+💡 **이것들은 AI 채팅 명령어이며, 터미널/CMD 명령어가 아닙니다.**
 
 ---
 

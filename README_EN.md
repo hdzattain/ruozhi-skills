@@ -53,34 +53,78 @@ Output: The weather is so nice today, I want to turn off the sun.
 
 ## 🚀 Quick Start
 
-### Installation
+> ⚠️ **Important**: `/ruozhi-ask` and other commands are **Slash Commands inside the AI chat box** — NOT terminal/CMD commands.
+> Do NOT run them in CMD, PowerShell, or Terminal. Type them in the AI chat window after installation.
+
+### Step 1: Install the Skill (clone locally)
 
 #### For Claude Code users:
+
+**macOS / Linux:**
 ```bash
 cd your-project
 mkdir -p .claude/skills
 git clone https://github.com/hdzattain/ruozhi-skills .claude/skills/create-ruozhi
 ```
 
+**Windows CMD:**
+```cmd
+cd your-project
+mkdir .claude\skills
+git clone https://github.com/hdzattain/ruozhi-skills .claude\skills\create-ruozhi
+```
+
+---
+
 #### For OpenClaw users:
+
+**macOS / Linux:**
 ```bash
 git clone https://github.com/hdzattain/ruozhi-skills ~/.openclaw/skills/create-ruozhi
 ```
 
+**Windows CMD:**
+```cmd
+git clone https://github.com/hdzattain/ruozhi-skills %USERPROFILE%\.openclaw\skills\create-ruozhi
+```
+
+**Windows PowerShell:**
+```powershell
+git clone https://github.com/hdzattain/ruozhi-skills "$env:USERPROFILE\.openclaw\skills\create-ruozhi"
+```
+
+---
+
 #### For WorkBuddy users:
+
+**macOS / Linux:**
 ```bash
 git clone https://github.com/hdzattain/ruozhi-skills ~/.workbuddy/skills/create-ruozhi
 ```
 
-### Usage
+**Windows CMD:**
+```cmd
+git clone https://github.com/hdzattain/ruozhi-skills %USERPROFILE%\.workbuddy\skills\create-ruozhi
+```
 
-After installation, type in chat:
+**Windows PowerShell:**
+```powershell
+git clone https://github.com/hdzattain/ruozhi-skills "$env:USERPROFILE\.workbuddy\skills\create-ruozhi"
+```
+
+---
+
+### Step 2: Use in the AI Chat Box
+
+After installation, **open the Claude Code / OpenClaw / WorkBuddy chat window** and type:
 
 ```
-/ruozhi-ask    # Ask anything, get absurd wisdom
-/ruozhi-create # Transform normal text into "dumb" style
-/ruozhi-game   # Play a chain-reply game with AI
+/ruozhi-ask    → Ask anything, get absurd wisdom
+/ruozhi-create → Transform normal text into "dumb" style
+/ruozhi-game   → Play a chain-reply game with AI
 ```
+
+💡 **These are AI chat commands, not terminal/CMD commands.**
 
 ---
 

@@ -73,37 +73,78 @@
 
 ## 🚀 快速开始
 
-### 安装
+> ⚠️ **重要说明**：`/ruozhi-ask` 等命令是 **AI 对话框中的 Slash Command**，不是系统终端命令。
+> 请勿在 CMD / PowerShell / Terminal 中直接运行，需在 AI 工具的聊天框中输入。
 
-#### 方式一：Claude Code 用户
+### 第一步：安装 Skill（克隆到本地）
+
+#### Claude Code 用户
+
+**macOS / Linux：**
 ```bash
-# 进入你的项目目录
 cd your-project
-
-# 克隆 Skill
 mkdir -p .claude/skills
 git clone https://github.com/hdzattain/ruozhi-skills .claude/skills/create-ruozhi
 ```
 
-#### 方式二：OpenClaw 用户
+**Windows CMD：**
+```cmd
+cd your-project
+mkdir .claude\skills
+git clone https://github.com/hdzattain/ruozhi-skills .claude\skills\create-ruozhi
+```
+
+---
+
+#### OpenClaw 用户
+
+**macOS / Linux：**
 ```bash
 git clone https://github.com/hdzattain/ruozhi-skills ~/.openclaw/skills/create-ruozhi
 ```
 
-#### 方式三：WorkBuddy 用户
+**Windows CMD：**
+```cmd
+git clone https://github.com/hdzattain/ruozhi-skills %USERPROFILE%\.openclaw\skills\create-ruozhi
+```
+
+**Windows PowerShell：**
+```powershell
+git clone https://github.com/hdzattain/ruozhi-skills "$env:USERPROFILE\.openclaw\skills\create-ruozhi"
+```
+
+---
+
+#### WorkBuddy 用户
+
+**macOS / Linux：**
 ```bash
 git clone https://github.com/hdzattain/ruozhi-skills ~/.workbuddy/skills/create-ruozhi
 ```
 
-### 使用
+**Windows CMD：**
+```cmd
+git clone https://github.com/hdzattain/ruozhi-skills %USERPROFILE%\.workbuddy\skills\create-ruozhi
+```
 
-安装完成后，在对话框中输入：
+**Windows PowerShell：**
+```powershell
+git clone https://github.com/hdzattain/ruozhi-skills "$env:USERPROFILE\.workbuddy\skills\create-ruozhi"
+```
+
+---
+
+### 第二步：在 AI 对话框中使用
+
+安装完成后，**打开 Claude Code / OpenClaw / WorkBuddy 的聊天框**，输入：
 
 ```
-/ruozhi-ask    # 弱智吧智慧问答
-/ruozhi-create # 风格转换器
-/ruozhi-game   # 接龙挑战
+/ruozhi-ask    → 向弱智 AI 提问，获得神回复
+/ruozhi-create → 把正经内容转换成弱智风格
+/ruozhi-game   → 和 AI 玩弱智接龙挑战
 ```
+
+💡 **这些是 AI 聊天框里的命令，不是 CMD/终端 命令。**
 
 ---
 

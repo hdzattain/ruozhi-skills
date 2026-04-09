@@ -53,34 +53,78 @@ AI:    なぜ辞める？働かなければいいだけ。
 
 ## 🚀 クイックスタート
 
-### インストール
+> ⚠️ **重要**：`/ruozhi-ask` などのコマンドは **AIチャット欄のスラッシュコマンド** です — ターミナル/CMDコマンドではありません。
+> CMD・PowerShell・Terminalでは実行しないでください。インストール後、AIチャット欄で入力してください。
+
+### ステップ1：Skillをインストール（ローカルにクローン）
 
 #### Claude Code ユーザー向け：
+
+**macOS / Linux：**
 ```bash
 cd your-project
 mkdir -p .claude/skills
 git clone https://github.com/hdzattain/ruozhi-skills .claude/skills/create-ruozhi
 ```
 
+**Windows CMD：**
+```cmd
+cd your-project
+mkdir .claude\skills
+git clone https://github.com/hdzattain/ruozhi-skills .claude\skills\create-ruozhi
+```
+
+---
+
 #### OpenClaw ユーザー向け：
+
+**macOS / Linux：**
 ```bash
 git clone https://github.com/hdzattain/ruozhi-skills ~/.openclaw/skills/create-ruozhi
 ```
 
+**Windows CMD：**
+```cmd
+git clone https://github.com/hdzattain/ruozhi-skills %USERPROFILE%\.openclaw\skills\create-ruozhi
+```
+
+**Windows PowerShell：**
+```powershell
+git clone https://github.com/hdzattain/ruozhi-skills "$env:USERPROFILE\.openclaw\skills\create-ruozhi"
+```
+
+---
+
 #### WorkBuddy ユーザー向け：
+
+**macOS / Linux：**
 ```bash
 git clone https://github.com/hdzattain/ruozhi-skills ~/.workbuddy/skills/create-ruozhi
 ```
 
-### 使い方
+**Windows CMD：**
+```cmd
+git clone https://github.com/hdzattain/ruozhi-skills %USERPROFILE%\.workbuddy\skills\create-ruozhi
+```
 
-インストール後、チャットで以下のコマンドを入力：
+**Windows PowerShell：**
+```powershell
+git clone https://github.com/hdzattain/ruozhi-skills "$env:USERPROFILE\.workbuddy\skills\create-ruozhi"
+```
+
+---
+
+### ステップ2：AIチャット欄で使用
+
+インストール後、**Claude Code / OpenClaw / WorkBuddy のチャット欄**を開いて入力：
 
 ```
-/ruozhi-ask    # 何でも聞いて、バカ知恵をもらう
-/ruozhi-create # 普通のテキストをバカスタイルに変換
-/ruozhi-game   # AIと連想ゲームで遊ぶ
+/ruozhi-ask    → 何でも聞いて、バカ知恵をもらう
+/ruozhi-create → 普通のテキストをバカスタイルに変換
+/ruozhi-game   → AIと連想ゲームで遊ぶ
 ```
+
+💡 **これらはAIチャットコマンドであり、ターミナル/CMDコマンドではありません。**
 
 ---
 
