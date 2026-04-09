@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#1a1a2e" stroke="#7c3aed" stroke-width="4"/>
+  
+  <!-- Brain emoji style shape -->
+  <text x="100" y="90" font-size="60" text-anchor="middle" dominant-baseline="middle">🧠</text>
+  
+  <!-- Text -->
+  <text x="100" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" 
+        text-anchor="middle" fill="#e0e0ff">弱智吧.Skill</text>
+  <text x="100" y="163" font-family="Arial, sans-serif" font-size="10" 
+        text-anchor="middle" fill="#a78bfa">RuoZhiBa.Skill</text>
+</svg>

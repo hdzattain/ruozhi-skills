@@ -3,7 +3,7 @@
 > **用弱智智慧治愈你的焦虑，Claude Code/OpenClaw/WorkBuddy最强幽默Skill！欢迎来到弱智宇宙！**
 
 <p align="center">
-  <img src="assets/logo.png" alt="弱智吧.Skill Logo" width="200">
+  <img src="assets/logo.svg" alt="弱智吧.Skill Logo" width="200">
 </p>
 
 <p align="center">
@@ -68,9 +68,6 @@
       因为我不想让它看到我没涂防晒的样子。
 ```
 
-<p align="center">
-  <img src="assets/demo.gif" alt="演示GIF" width="600">
-</p>
 
 ---
 
@@ -261,13 +258,8 @@ git clone https://github.com/hdzattain/ruozhi-skills ~/.workbuddy/skills/create-
 
 ---
 
-## 📰 媒体报道
 
-- [36氪 - 疯狂的Skill](https://36kr.com/p/3752193867809283)
-- [知乎专栏 - 各种Skill向你袭来](https://zhuanlan.zhihu.com/p/2023409375402886538)
-- [人人都是产品经理 - 当同事、老板、前任都被做成Skill](https://www.woshipm.com/ai/6373267.html)
 
----
 
 ## 🌟 Star History
 
